@@ -10,8 +10,8 @@ public class HamsterTestSuite_Test {
   public void test_Demo() throws Exception {
     DemoHamsterProgram sut = new DemoHamsterProgram();
     sut.execute();
-    Assert.assertEquals("Expected $grains grains, but hamster has " + Integer.toString(sut.hamster.grainInMouth), Integer.valueOf(sut.hamster.grainInMouth), sut.hamster.grainInMouth);
-    Assert.assertEquals(Integer.valueOf(sut.territory.getCellAt(1, 5).grainCount), sut.territory.getCellAt(1, 5).grainCount);
+    Assert.assertEquals("Expected $grains grains, but hamster has " + Integer.toString(sut.hamster.grainInMouth), Integer.valueOf(0), sut.hamster.grainInMouth);
+    Assert.assertEquals(Integer.valueOf(0), sut.territory.getCellAt(1, 5).grainCount);
     Assert.assertEquals(Integer.valueOf(7), Integer.valueOf(sut.hamster.writtenMessages.size()));
     Assert.assertEquals("mouth is empty!", sut.hamster.writtenMessages.get(1 - 1));
     Assert.assertEquals("paule got a grain", sut.hamster.writtenMessages.get(2 - 1));
